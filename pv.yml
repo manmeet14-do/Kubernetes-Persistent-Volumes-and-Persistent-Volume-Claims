@@ -1,0 +1,21 @@
+kind: PersistentVolume
+apiVersion: v1
+
+metadata:
+  name: employee-pv
+
+spec:
+  storageClassName: manual
+
+  capacity:
+    storage: 1Gi
+
+  accessModes:
+    - ReadWriteOnce
+
+  persistentVolumeReclaimPolicy: Retain
+
+  volumeMode: Filesystem
+
+  hostPath:
+    path: /mnt/data

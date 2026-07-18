@@ -1,0 +1,24 @@
+kind: Deployment
+apiVersion: apps/v1
+metadata:
+   name: employee-deployment
+
+spec:
+   replicas: 2
+   selector:
+    matchLabels:
+        app: employee
+
+   template:
+    metadata:
+      labels:
+        app: employee
+    spec:
+      containers:
+       - name: employee-container
+         image: employeee-app:v1
+         imagePullPolicy: Never
+         ports:
+           - containerPort: 5000
+
+
