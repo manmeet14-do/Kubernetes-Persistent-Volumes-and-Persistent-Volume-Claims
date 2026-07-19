@@ -2,7 +2,8 @@ kind: PersistentVolume
 apiVersion: v1
 
 metadata:
-  name: employee-pv
+   name:  employee-pv
+
 
 spec:
   storageClassName: manual
@@ -17,5 +18,6 @@ spec:
 
   volumeMode: Filesystem
 
+
   hostPath:
-    path: /mnt/data
+     path: /mnt/data

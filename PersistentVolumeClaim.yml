@@ -5,12 +5,15 @@ metadata:
   name: employee-pvc
 
 spec:
-  accessModes:
-    - ReadWriteOnce   
+  storageClassName: manual
 
+  accessModes:
+     - ReadWriteOnce
 
   resources:
     requests:
-     storage: 1Gi
+      storage: 1Gi
 
-  volumeName:  employee-pv
+  volumeName: employee-pv
+
+
